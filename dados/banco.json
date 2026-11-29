@@ -1,0 +1,142 @@
+{
+  "ongs": [
+    {
+      "id": "patas-de-afeto",
+      "nome": "Patas de Afeto",
+      "cidade": "São Paulo/SP",
+      "endereco": "Rua Exemplo, 999 - São Paulo/SP",
+      "email": "contato@patasdeafeto.org.br",
+      "telefone": "(11) 99999-9999",
+      "descricao1": "A Patas de Afeto é uma ONG dedicada ao resgate, à proteção e à adoção responsável de cães e gatos em situação de abandono. Com o apoio de voluntários, oferece acolhimento e cuidados para que cada animal tenha a chance de encontrar um lar seguro e cheio de carinho.",
+      "descricao2": "Além de aproximar animais e famílias, a ONG promove a conscientização sobre castração, bem-estar animal e guarda responsável. Sua missão é transformar vidas e mostrar que todo encontro pode começar com uma pata e se tornar uma história de afeto."
+    },
+    {
+      "id": "amigos-bichos-zl",
+      "nome": "Amigos dos Bichos ZL",
+      "cidade": "São Paulo/SP",
+      "endereco": "Av. Itaquera, 1420 - São Paulo/SP",
+      "email": "adocao@amigosbichoszl.org.br",
+      "telefone": "(11) 98888-1122",
+      "descricao1": "Atuando na Zona Leste de São Paulo, a Amigos dos Bichos ZL resgata cães e gatos vítimas de maus-tratos, garantindo acompanhamento veterinário completo, vacinação e microchipagem antes da adoção.",
+      "descricao2": "Realizamos feiras de adoção semanais e acompanhamento pós-adoção para garantir a adaptação tranquila entre o pet e sua nova família."
+    },
+    {
+      "id": "refugio-silvestre",
+      "nome": "Refúgio Fauna & Vida",
+      "cidade": "Campinas/SP",
+      "endereco": "Estrada das Palmeiras, 310 - Campinas/SP",
+      "email": "triagem@refugiofauna.org.br",
+      "telefone": "(19) 99777-3344",
+      "descricao1": "Entidade especializada na reabilitação e guarda responsável de aves, pequenos mamíferos e animais silvestres legalizados oriundos de entregas voluntárias.",
+      "descricao2": "Orientamos futuros tutores sobre recintos adequados, alimentação específica e manejo responsável."
+    },
+    {
+      "id": "santuario-patas-grandes",
+      "nome": "Santuário Patas Grandes",
+      "cidade": "Guarulhos/SP",
+      "endereco": "Rodovia Fernão Dias, Km 78 - Guarulhos/SP",
+      "email": "contato@santuariopatas.org.br",
+      "telefone": "(11) 99666-5500",
+      "descricao1": "Santuário voltado ao resgate e adoção assistida de cães de grande porte e equinos aposentados que precisam de espaço amplo e acompanhamento especializado.",
+      "descricao2": "Cada adoção passa por visita técnica e orientação comportamental gratuita com nossa equipe."
+    }
+  ],
+  "animais": [
+    {
+      "id": 1,
+      "nome": "Dona Rita",
+      "especie": "Cães",
+      "raca": "Vira-Lata, fêmea",
+      "altura": "100cm de altura",
+      "largura": "80cm de largura",
+      "personalidade": "Personalidade dócil",
+      "historia": "Vira-Lata, do gênero feminino, uma adorável cachorra, que passou por inúmeros lares, e por longos 3 anos de adestramento.",
+      "ongId": "patas-de-afeto",
+      "foto": "https://unsplash.com/photos/gWzTum_yMCg/download?force=true&w=800"
+    },
+    {
+      "id": 2,
+      "nome": "Mingau",
+      "especie": "Gatos",
+      "raca": "SRD Rajado, macho",
+      "altura": "32cm de altura",
+      "largura": "45cm de largura",
+      "personalidade": "Calmo e carinhoso",
+      "historia": "Resgatado ainda filhote junto com sua irmã, Mingau adora cochilar ao sol e convive muito bem com cães tranquilos.",
+      "ongId": "patas-de-afeto",
+      "foto": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "nome": "Bento",
+      "especie": "Cães",
+      "raca": "Golden Mix, macho",
+      "altura": "62cm de altura",
+      "largura": "75cm de largura",
+      "personalidade": "Sociável e brincalhão",
+      "historia": "Bento tem 2 anos, é castrado, vacinado e adora passeios no parque. Ideal para famílias ativas.",
+      "ongId": "amigos-bichos-zl",
+      "foto": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 4,
+      "nome": "Luna",
+      "especie": "Gatos",
+      "raca": "Siamês Mix, fêmea",
+      "altura": "28cm de altura",
+      "largura": "40cm de largura",
+      "personalidade": "Curiosa e afetuosa",
+      "historia": "Luna foi acolhida após ser encontrada em uma praça. É extremamente companheira e já usa caixa de areia perfeitamente.",
+      "ongId": "amigos-bichos-zl",
+      "foto": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 5,
+      "nome": "Pipoca",
+      "especie": "Silvestres",
+      "raca": "Calopsita Silvestre, macho",
+      "altura": "25cm de altura",
+      "largura": "18cm de largura",
+      "personalidade": "Cantor e manso",
+      "historia": "Entregue voluntariamente ao refúgio, Pipoca responde a assobios e busca um tutor que ofereça viveiro espaçoso.",
+      "ongId": "refugio-silvestre",
+      "foto": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 6,
+      "nome": "Atlas",
+      "especie": "Grande Porte",
+      "raca": "Pastor Alemão Mix, macho",
+      "altura": "72cm de altura",
+      "largura": "92cm de largura",
+      "personalidade": "Protetor e obediente",
+      "historia": "Atlas recebeu treinamento básico de obediência no santuário e procura uma casa com quintal seguro.",
+      "ongId": "santuario-patas-grandes",
+      "foto": "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 7,
+      "nome": "Amora",
+      "especie": "Cães",
+      "raca": "Beagle Mix, fêmea",
+      "altura": "42cm de altura",
+      "largura": "55cm de largura",
+      "personalidade": "Alegre e dócil",
+      "historia": "Amora tem 1 ano e meio, se dá super bem com crianças e outros animais de pequeno e médio porte.",
+      "ongId": "patas-de-afeto",
+      "foto": "https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 8,
+      "nome": "Oliver",
+      "especie": "Gatos",
+      "raca": "Frajola, macho",
+      "altura": "30cm de altura",
+      "largura": "44cm de largura",
+      "personalidade": "Tranquilo e observador",
+      "historia": "Oliver é castrado, testado negativo para FIV/FeLV e adora ficar perto de janelas teladas.",
+      "ongId": "amigos-bichos-zl",
+      "foto": "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}

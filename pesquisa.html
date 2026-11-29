@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecAdopt - Pesquisar Animais e ONGs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS em Cascata -->
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/pesquisa.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- CABEÇALHO GLOBAL -->
+    <header class="cabecalho">
+        <a href="index.html" class="logotipo">
+            <div class="icone-marca">
+                <i data-lucide="paw-print"></i>
+            </div>
+            <span class="nome-marca">TecAdopt</span>
+        </a>
+
+        <div class="acoes-cabecalho">
+            <div class="barra-busca">
+                <i data-lucide="search"></i>
+                <input type="text" id="input-busca-pesquisa" placeholder="Pesquise por animal, raça ou abrigo...">
+            </div>
+            <button class="botao-menu" id="abrir-menu" aria-label="Abrir menu de navegação">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- MENU LATERAL DE NAVEGAÇÃO -->
+    <div class="fundo-escuro" id="fundo-escuro"></div>
+    <nav class="menu-navegacao" id="menu-navegacao">
+        <div class="topo-menu">
+            <span class="nome-marca">Menu</span>
+            <button class="botao-menu" id="fechar-menu" aria-label="Fechar menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <ul class="lista-links-menu">
+            <li><a href="index.html"><i data-lucide="home"></i> Início</a></li>
+            <li><a href="pesquisa.html"><i data-lucide="search"></i> Pesquisar Animais</a></li>
+        </ul>
+    </nav>
+
+    <!-- BARRA DE FILTROS INTERATIVOS -->
+    <section class="secao-filtros">
+        <div class="container-filtros">
+            <div class="grupo-filtros-rolagem">
+                <div class="filtro-pill">
+                    <i data-lucide="map-pin"></i>
+                    <select id="filtro-localizacao" aria-label="Filtrar por localização">
+                        <option value="">Localização</option>
+                    </select>
+                </div>
+
+                <div class="filtro-pill">
+                    <i data-lucide="paw-print"></i>
+                    <select id="filtro-especie" aria-label="Filtrar por espécie">
+                        <option value="">Animais</option>
+                    </select>
+                </div>
+
+                <div class="filtro-pill">
+                    <i data-lucide="building-2"></i>
+                    <select id="filtro-ong" aria-label="Filtrar por ONG">
+                        <option value="">ONGs</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="button" class="botao-limpar-filtro" id="limpar-filtros">
+                <i data-lucide="x"></i>
+                <span>Limpar filtros</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- GRADE COMPLETA DE RESULTADOS -->
+    <main class="conteudo-pesquisa">
+        <div class="barra-status-resultados">
+            <p id="contador-resultados">Carregando animais disponíveis...</p>
+            <span class="dica-deslize-mobile">
+                <i data-lucide="move-horizontal"></i> Deslize para ver mais
+            </span>
+        </div>
+
+        <div class="grade-pesquisa" id="grade-animais-pesquisa"></div>
+    </main>
+
+    <!-- POPUP MODAL DE DETALHES (APENAS DESKTOP) -->
+    <div class="modal-popup" id="modal-detalhes" role="dialog" aria-modal="true">
+        <div class="caixa-popup" id="conteudo-popup"></div>
+    </div>
+
+    <!-- RODAPÉ GLOBAL -->
+    <footer class="rodape">
+        <div class="contato-info">
+            <h2>Contato</h2>
+            <ul class="lista-contato">
+                <li><i data-lucide="map-pin"></i> Rua Exemplo, 999 - São Paulo/SP</li>
+                <li><i data-lucide="mail"></i> E-mail: tecadopt@gmail.com</li>
+                <li><i data-lucide="phone"></i> Tel: (11) 99999-9999</li>
+            </ul>
+        </div>
+        <div class="mapa-rodape">
+            <iframe 
+                title="Mapa de localização TecAdopt"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-46.6650%2C-23.5650%2C-46.6250%2C-23.5400&layer=mapnik&marker=-23.5525%2C-46.6450">
+            </iframe>
+        </div>
+    </footer>
+
+    <!-- Scripts Modulares -->
+    <script src="./js/api.js"></script>
+    <script src="./js/global.js"></script>
+    <script src="./js/popup.js"></script>
+    <script src="./js/pesquisa.js"></script>
+</body>
+</html>

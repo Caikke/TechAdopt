@@ -1,0 +1,852 @@
+/* ==========================================================
+   CSS/GLOBAL.CSS - DESIGN SYSTEM E COMPONENTES GLOBAIS
+   ========================================================== */
+:root {
+    --cor-fundo-base: #F6F7F1;
+    --cor-moldura-foto: #EAECE2;
+    --cor-verde-principal: #2C4332;
+    --cor-cinza-slate: #2C4343;
+    --cor-coral-destaque: #FF8859;
+    --cor-coral-hover: #e87243;
+    --cor-branco: #FFFFFF;
+    --cor-borda-suave: #E2E4DC;
+    --sombra-cartao: 0 4px 12px rgba(44, 67, 50, 0.08);
+    --fonte-principal: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-branco);
+    color: var(--cor-verde-principal);
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+[data-lucide] {
+    width: 20px;
+    height: 20px;
+    stroke-width: 2;
+    flex-shrink: 0;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 5%;
+    background-color: var(--cor-branco);
+    border-bottom: 2px solid var(--cor-fundo-base);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logotipo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--cor-cinza-slate);
+}
+
+.icone-marca {
+    width: 40px;
+    height: 40px;
+    background-color: var(--cor-fundo-base);
+    border: 2px solid var(--cor-coral-destaque);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cor-coral-destaque);
+}
+
+.nome-marca {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cor-cinza-slate);
+    letter-spacing: -0.5px;
+}
+
+.acoes-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.barra-busca {
+    display: flex;
+    align-items: center;
+    background-color: var(--cor-fundo-base);
+    padding: 9px 18px;
+    border-radius: 25px;
+    width: 380px;
+    border: 1px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.barra-busca:focus-within {
+    border-color: var(--cor-coral-destaque);
+}
+
+.barra-busca i {
+    color: var(--cor-cinza-slate);
+    width: 18px;
+    height: 18px;
+}
+
+.barra-busca input {
+    border: none;
+    background: transparent;
+    width: 100%;
+    outline: none;
+    font-size: 13px;
+    margin-left: 10px;
+    color: var(--cor-cinza-slate);
+    font-family: var(--fonte-principal);
+}
+
+.botao-menu {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--cor-verde-principal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.botao-menu:hover {
+    background-color: var(--cor-fundo-base);
+}
+
+.botao-menu i {
+    width: 28px;
+    height: 28px;
+}
+
+/* Menu Lateral (sem destaque fixo) */
+.menu-navegacao {
+    position: fixed;
+    top: 0;
+    right: -320px;
+    width: 300px;
+    height: 100vh;
+    background-color: var(--cor-fundo-base);
+    box-shadow: -6px 0 20px rgba(0, 0, 0, 0.12);
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    z-index: 300;
+    transition: right 0.3s ease;
+}
+
+.menu-navegacao.aberto {
+    right: 0;
+}
+
+.topo-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--cor-borda-suave);
+    padding-bottom: 16px;
+}
+
+.lista-links-menu {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lista-links-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--cor-verde-principal);
+    font-family: var(--fonte-principal);
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lista-links-menu a:hover {
+    background-color: var(--cor-borda-suave);
+    color: var(--cor-verde-principal);
+}
+
+.fundo-escuro {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(44, 67, 50, 0.55);
+    backdrop-filter: blur(2px);
+    z-index: 250;
+    display: none;
+}
+
+.fundo-escuro.visivel {
+    display: block;
+}
+
+/* Botões e Cards */
+.botao-coral {
+    background-color: var(--cor-coral-destaque);
+    color: var(--cor-branco);
+    border: none;
+    padding: 11px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    font-family: var(--fonte-principal);
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.botao-coral:hover {
+    background-color: var(--cor-coral-hover);
+    transform: translateY(-1px);
+}
+
+.cartao-animal {
+    background-color: var(--cor-fundo-base);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--cor-borda-suave);
+    box-shadow: var(--sombra-cartao);
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cartao-animal:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(44, 67, 50, 0.14);
+}
+
+/* Moldura ajustada para não cortar as fotos */
+.moldura-foto {
+    background-color: var(--cor-moldura-foto);
+    margin: 12px 12px 0 12px;
+    border-radius: 10px;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moldura-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.etiqueta-especie {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(44, 67, 50, 0.9);
+    color: var(--cor-branco);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    z-index: 2;
+}
+
+.cartao-corpo {
+    padding: 18px 16px 22px 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.cartao-corpo h3 {
+    color: var(--cor-verde-principal);
+    font-weight: 600;
+}
+
+.cartao-resumo {
+    font-size: 13px;
+    color: var(--cor-cinza-slate);
+}
+
+.cartao-ong {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--cor-coral-destaque);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.dica-deslize-mobile {
+    display: none;
+}
+
+/* Card Popup (Modal de Detalhes e Modal de Interesse em Adoção) */
+.modal-popup {
+    position: fixed;
+    inset: 0;
+    z-index: 400;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: rgba(44, 67, 50, 0.55);
+    backdrop-filter: blur(2px);
+}
+
+.modal-popup.aberto {
+    display: flex;
+}
+
+#modal-adocao {
+    z-index: 500;
+}
+
+.caixa-popup {
+    background-color: var(--cor-branco);
+    width: 100%;
+    max-width: 880px;
+    max-height: 92vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    border: 2px solid var(--cor-borda-suave);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    position: relative;
+}
+
+.caixa-adocao {
+    max-width: 520px;
+    padding: 32px;
+}
+
+.fechar-popup {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--cor-branco);
+    color: var(--cor-verde-principal);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.fechar-popup:hover {
+    background-color: var(--cor-coral-destaque);
+    color: var(--cor-branco);
+}
+
+.popup-topo-animal {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    background-color: var(--cor-fundo-base);
+    border-bottom: 1px solid var(--cor-borda-suave);
+}
+
+.popup-foto-animal {
+    background-color: var(--cor-moldura-foto);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 290px;
+    max-height: 350px;
+}
+
+.popup-foto-animal img {
+    width: 100%;
+    height: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    display: block;
+}
+
+.popup-info-animal {
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+.popup-info-animal h2 {
+    color: var(--cor-verde-principal);
+    font-size: 28px;
+}
+
+.popup-historia {
+    color: var(--cor-coral-destaque);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.lista-atributos {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 4px;
+}
+
+.lista-atributos li {
+    font-size: 14px;
+    color: var(--cor-coral-destaque);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.popup-secao-ong {
+    padding: 24px 32px;
+    background-color: var(--cor-branco);
+}
+
+.cabecalho-ong {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.selo-ong {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: var(--cor-cinza-slate);
+    font-size: 16px;
+}
+
+.selo-ong i {
+    color: var(--cor-coral-destaque);
+    width: 28px;
+    height: 28px;
+}
+
+.texto-ong {
+    text-align: center;
+    color: var(--cor-coral-destaque);
+    font-size: 13.5px;
+    line-height: 1.65;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.rodape-ong-contato {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+    align-items: center;
+    background-color: var(--cor-fundo-base);
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.mini-mapa-ong {
+    width: 100%;
+    height: 105px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--cor-borda-suave);
+}
+
+.mini-mapa-ong iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.dados-contato-ong {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dados-contato-ong li {
+    font-size: 12.5px;
+    color: var(--cor-verde-principal);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dados-contato-ong i {
+    width: 16px;
+    height: 16px;
+    color: var(--cor-verde-principal);
+}
+
+.faixa-adotar {
+    background-color: var(--cor-verde-principal);
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.faixa-adotar span {
+    color: var(--cor-branco);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.acoes-faixa {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.botao-pagina-completa {
+    color: var(--cor-fundo-base);
+    font-size: 13px;
+    text-decoration: underline;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Formulário de Interesse em Adoção */
+.cabecalho-adocao {
+    margin-bottom: 18px;
+    padding-right: 28px;
+}
+
+.cabecalho-adocao h2 {
+    font-size: 22px;
+    color: var(--cor-verde-principal);
+    margin-bottom: 6px;
+}
+
+.cabecalho-adocao p {
+    font-size: 13px;
+    color: var(--cor-cinza-slate);
+}
+
+.formulario-adocao {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.campo-adocao {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo-adocao label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--cor-verde-principal);
+}
+
+.campo-adocao input,
+.campo-adocao textarea {
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda-suave);
+    background-color: var(--cor-fundo-base);
+    font-family: var(--fonte-principal);
+    font-size: 14px;
+    color: var(--cor-cinza-slate);
+    outline: none;
+}
+
+.campo-adocao input:focus,
+.campo-adocao textarea:focus {
+    border-color: var(--cor-coral-destaque);
+}
+
+.nota-email-futuro {
+    font-size: 12px;
+    color: var(--cor-cinza-slate);
+    background-color: var(--cor-fundo-base);
+    padding: 10px 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.nota-email-futuro i {
+    width: 16px;
+    height: 16px;
+    color: var(--cor-coral-destaque);
+    margin-top: 2px;
+}
+
+.confirmacao-adocao {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+}
+
+.icone-sucesso-adocao {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-color: var(--cor-fundo-base);
+    color: var(--cor-verde-principal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone-sucesso-adocao i {
+    width: 28px;
+    height: 28px;
+}
+
+.resumo-envio-adocao {
+    width: 100%;
+    background-color: var(--cor-fundo-base);
+    border-radius: 10px;
+    padding: 14px;
+    text-align: left;
+    font-size: 13px;
+    color: var(--cor-cinza-slate);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Rodapé Global */
+.rodape {
+    background-color: var(--cor-fundo-base);
+    padding: 45px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 60px;
+    border-top: 1px solid var(--cor-borda-suave);
+}
+
+.contato-info h2 {
+    margin-bottom: 18px;
+    color: var(--cor-verde-principal);
+}
+
+.lista-contato {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lista-contato li {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--cor-cinza-slate);
+}
+
+.lista-contato i {
+    width: 17px;
+    height: 17px;
+    color: var(--cor-verde-principal);
+}
+
+.mapa-rodape {
+    width: 340px;
+    height: 165px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--cor-borda-suave);
+    box-shadow: var(--sombra-cartao);
+}
+
+.mapa-rodape iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ==========================================================
+   RESPONSIVIDADE MOBILE GLOBAL
+   ========================================================== */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    .cabecalho {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px 4%;
+        gap: 12px;
+    }
+
+    .logotipo {
+        justify-content: center;
+    }
+
+    .nome-marca {
+        font-size: 20px;
+    }
+
+    .acoes-cabecalho {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .barra-busca {
+        width: 100%;
+        padding: 8px 14px;
+    }
+
+    .barra-busca input {
+        font-size: 12px;
+    }
+
+    .dica-deslize-mobile {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12px;
+        color: var(--cor-cinza-slate);
+        margin-bottom: 12px;
+    }
+
+    .dica-deslize-mobile i {
+        width: 16px;
+        height: 16px;
+        color: var(--cor-coral-destaque);
+    }
+
+    /* No celular, não abrir o popup de detalhes (vai direto para detalhes.html) */
+    #modal-detalhes {
+        display: none !important;
+    }
+
+    .modal-popup {
+        padding: 12px;
+    }
+
+    .caixa-adocao {
+        padding: 22px 18px;
+    }
+
+    .popup-topo-animal {
+        grid-template-columns: 1fr;
+    }
+
+    .popup-foto-animal {
+        min-height: 220px;
+        max-height: 270px;
+    }
+
+    .popup-info-animal,
+    .popup-secao-ong {
+        padding: 20px;
+    }
+
+    .rodape-ong-contato {
+        grid-template-columns: 1fr;
+    }
+
+    .faixa-adotar {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px 20px;
+    }
+
+    .faixa-adotar span {
+        font-size: 15px;
+    }
+
+    .rodape {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 5%;
+        margin-top: 40px;
+    }
+
+    .lista-contato li {
+        font-size: 12px;
+    }
+
+    .mapa-rodape {
+        width: 100%;
+        height: 180px;
+    }
+}

@@ -1,0 +1,41 @@
+/* ==========================================================
+   CSS/DETALHES.CSS - ESTILOS DA PÁGINA DE DETALHES DO ANIMAL
+   ========================================================== */
+.container-detalhes {
+    max-width: 980px;
+    margin: 32px auto 0 auto;
+    padding: 0 5%;
+}
+
+.barra-voltar {
+    margin-bottom: 18px;
+}
+
+.link-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--cor-verde-principal);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.link-voltar:hover {
+    color: var(--cor-coral-destaque);
+}
+
+.ficha-completa {
+    background-color: var(--cor-branco);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--cor-borda-suave);
+    box-shadow: var(--sombra-cartao);
+}
+
+@media (max-width: 768px) {
+    .container-detalhes {
+        margin-top: 18px;
+        padding: 0 4%;
+    }
+}

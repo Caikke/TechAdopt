@@ -1,0 +1,107 @@
+/* ==========================================================
+   CSS/HOME.CSS - ESTILOS ESPECÍFICOS DA PÁGINA INICIAL
+   ========================================================== */
+.secao-destaque {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    background-color: var(--cor-fundo-base);
+    border-bottom: 1px solid var(--cor-borda-suave);
+}
+
+.imagem-destaque {
+    height: 100%;
+    min-height: 390px;
+}
+
+.imagem-destaque img {
+    width: 100%;
+    height: 100%;
+    max-height: 440px;
+    object-fit: cover;
+    display: block;
+}
+
+.texto-destaque {
+    padding: 48px 7%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.texto-destaque h1 {
+    color: var(--cor-verde-principal);
+}
+
+.subtitulo-coral {
+    color: var(--cor-coral-destaque);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.descricao-missao {
+    color: var(--cor-coral-destaque);
+    font-size: 15px;
+    line-height: 1.65;
+    max-width: 560px;
+}
+
+.conteudo-principal {
+    padding: 55px 5% 10px 5%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.grade-animais {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-bottom: 36px;
+}
+
+.area-botao {
+    display: flex;
+    justify-content: flex-start;
+}
+
+/* Mobile: 1 card por vez rolando para baixo */
+@media (max-width: 768px) {
+    .secao-destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .imagem-destaque {
+        min-height: 240px;
+    }
+
+    .imagem-destaque img {
+        max-height: 260px;
+    }
+
+    .texto-destaque {
+        padding: 24px 5%;
+        gap: 10px;
+    }
+
+    .subtitulo-coral {
+        font-size: 14px;
+    }
+
+    .descricao-missao {
+        font-size: 13px;
+    }
+
+    .conteudo-principal {
+        padding: 24px 5% 10px 5%;
+    }
+
+    .grade-animais {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-bottom: 26px;
+    }
+
+    .area-botao {
+        justify-content: center;
+    }
+}
