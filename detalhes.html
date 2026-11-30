@@ -4,28 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TecAdopt - Detalhes do Animal</title>
+    <title>TechAdopt - Detalhes do Animal</title>
+    <link rel="icon" type="image/png" href="./media/img/TecAdopt.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- CSS em Cascata -->
     <link rel="stylesheet" href="./css/global.css">
     <link rel="stylesheet" href="./css/detalhes.css">
 
-    <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
 
-    <!-- CABEÇALHO GLOBAL -->
     <header class="cabecalho">
         <a href="index.html" class="logotipo">
-            <div class="icone-marca">
-                <i data-lucide="paw-print"></i>
-            </div>
-            <span class="nome-marca">TecAdopt</span>
+            <img src="./media/img/TecAdopt.png" alt="Logotipo TecAdopt" class="imagem-logo">
+            <span class="nome-marca">TechAdopt</span>
         </a>
 
         <div class="acoes-cabecalho">
@@ -39,7 +35,6 @@
         </div>
     </header>
 
-    <!-- MENU LATERAL DE NAVEGAÇÃO -->
     <div class="fundo-escuro" id="fundo-escuro"></div>
     <nav class="menu-navegacao" id="menu-navegacao">
         <div class="topo-menu">
@@ -54,7 +49,6 @@
         </ul>
     </nav>
 
-    <!-- CONTEÚDO PRINCIPAL DO CARD DE DETALHES -->
     <main class="container-detalhes">
         <div class="barra-voltar">
             <a href="pesquisa.html" class="link-voltar">
@@ -66,24 +60,22 @@
         <article class="ficha-completa" id="ficha-animal-detalhes"></article>
     </main>
 
-    <!-- RODAPÉ GLOBAL -->
     <footer class="rodape">
         <div class="contato-info">
             <h2>Contato</h2>
             <ul class="lista-contato">
                 <li><i data-lucide="map-pin"></i> Rua Exemplo, 999 - São Paulo/SP</li>
-                <li><i data-lucide="mail"></i> E-mail: tecadopt@gmail.com</li>
+                <li><i data-lucide="mail"></i> E-mail: TechAdopt@gmail.com</li>
                 <li><i data-lucide="phone"></i> Tel: (11) 99999-9999</li>
             </ul>
         </div>
         <div class="mapa-rodape">
-            <iframe title="Mapa de localização TecAdopt"
+            <iframe title="Mapa de localização TechAdopt"
                 src="https://www.openstreetmap.org/export/embed.html?bbox=-46.6650%2C-23.5650%2C-46.6250%2C-23.5400&layer=mapnik&marker=-23.5525%2C-46.6450">
             </iframe>
         </div>
     </footer>
 
-    <!-- Scripts Modulares -->
     <script src="./js/api.js"></script>
     <script src="./js/global.js"></script>
     <script src="./js/detalhes.js"></script>

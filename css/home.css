@@ -1,6 +1,3 @@
-/* ==========================================================
-   CSS/HOME.CSS - ESTILOS ESPECÍFICOS DA PÁGINA INICIAL
-   ========================================================== */
 .secao-destaque {
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;

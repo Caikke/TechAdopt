@@ -3,8 +3,8 @@
     {
       "id": "patas-de-afeto",
       "nome": "Patas de Afeto",
-      "cidade": "São Paulo/SP",
-      "endereco": "Rua Exemplo, 999 - São Paulo/SP",
+      "cidade": "Zona Sul",
+      "endereco": "Av. Santo Amaro, 1850 - Vila Nova Conceição, São Paulo/SP",
       "email": "contato@patasdeafeto.org.br",
       "telefone": "(11) 99999-9999",
       "descricao1": "A Patas de Afeto é uma ONG dedicada ao resgate, à proteção e à adoção responsável de cães e gatos em situação de abandono. Com o apoio de voluntários, oferece acolhimento e cuidados para que cada animal tenha a chance de encontrar um lar seguro e cheio de carinho.",
@@ -13,8 +13,8 @@
     {
       "id": "amigos-bichos-zl",
       "nome": "Amigos dos Bichos ZL",
-      "cidade": "São Paulo/SP",
-      "endereco": "Av. Itaquera, 1420 - São Paulo/SP",
+      "cidade": "Zona Leste",
+      "endereco": "Av. Itaquera, 1420 - Itaquera, São Paulo/SP",
       "email": "adocao@amigosbichoszl.org.br",
       "telefone": "(11) 98888-1122",
       "descricao1": "Atuando na Zona Leste de São Paulo, a Amigos dos Bichos ZL resgata cães e gatos vítimas de maus-tratos, garantindo acompanhamento veterinário completo, vacinação e microchipagem antes da adoção.",
@@ -23,22 +23,32 @@
     {
       "id": "refugio-silvestre",
       "nome": "Refúgio Fauna & Vida",
-      "cidade": "Campinas/SP",
-      "endereco": "Estrada das Palmeiras, 310 - Campinas/SP",
+      "cidade": "Zona Norte",
+      "endereco": "Av. Nova Cantareira, 2310 - Tucuruvi, São Paulo/SP",
       "email": "triagem@refugiofauna.org.br",
-      "telefone": "(19) 99777-3344",
-      "descricao1": "Entidade especializada na reabilitação e guarda responsável de aves, pequenos mamíferos e animais silvestres legalizados oriundos de entregas voluntárias.",
+      "telefone": "(11) 99777-3344",
+      "descricao1": "Entidade especializada na reabilitação e guarda responsável de aves, pequenos mamíferos e animais silvestres legalizados oriundos de entregas voluntárias na Zona Norte.",
       "descricao2": "Orientamos futuros tutores sobre recintos adequados, alimentação específica e manejo responsável."
     },
     {
       "id": "santuario-patas-grandes",
       "nome": "Santuário Patas Grandes",
-      "cidade": "Guarulhos/SP",
-      "endereco": "Rodovia Fernão Dias, Km 78 - Guarulhos/SP",
+      "cidade": "Zona Oeste",
+      "endereco": "Rua Cerro Corá, 980 - Lapa, São Paulo/SP",
       "email": "contato@santuariopatas.org.br",
       "telefone": "(11) 99666-5500",
-      "descricao1": "Santuário voltado ao resgate e adoção assistida de cães de grande porte e equinos aposentados que precisam de espaço amplo e acompanhamento especializado.",
+      "descricao1": "Santuário voltado ao resgate e adoção assistida de cães de grande porte na Zona Oeste que precisam de espaço amplo e acompanhamento especializado.",
       "descricao2": "Cada adoção passa por visita técnica e orientação comportamental gratuita com nossa equipe."
+    },
+    {
+      "id": "lar-coracao-peludo",
+      "nome": "Lar Coração Peludo",
+      "cidade": "Centro",
+      "endereco": "Rua Augusta, 740 - Consolação, São Paulo/SP",
+      "email": "contato@larcoracaopeludo.org.br",
+      "telefone": "(11) 99555-7788",
+      "descricao1": "O Lar Coração Peludo atua na região central de São Paulo promovendo o resgate, tratamento veterinário e socialização de cães e gatos em situação de vulnerabilidade.",
+      "descricao2": "Com foco em adoção consciente para apartamentos e casas, nossa equipe orienta cada família sobre adaptação, posse responsável e cuidados contínuos."
     }
   ],
   "animais": [
@@ -52,7 +62,7 @@
       "personalidade": "Personalidade dócil",
       "historia": "Vira-Lata, do gênero feminino, uma adorável cachorra, que passou por inúmeros lares, e por longos 3 anos de adestramento.",
       "ongId": "patas-de-afeto",
-      "foto": "https://unsplash.com/photos/gWzTum_yMCg/download?force=true&w=800"
+      "foto": "https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": 2,
@@ -137,6 +147,150 @@
       "historia": "Oliver é castrado, testado negativo para FIV/FeLV e adora ficar perto de janelas teladas.",
       "ongId": "amigos-bichos-zl",
       "foto": "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 9,
+      "nome": "Thor",
+      "especie": "Grande Porte",
+      "raca": "Labrador Caramelo, macho",
+      "altura": "68cm de altura",
+      "largura": "88cm de largura",
+      "personalidade": "Companheiro e energético",
+      "historia": "Resgatado próximo a uma rodovia na Zona Oeste, Thor é extremamente leal, castrado e adora brincar com bolinhas.",
+      "ongId": "santuario-patas-grandes",
+      "foto": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 10,
+      "nome": "Mel",
+      "especie": "Cães",
+      "raca": "Poodle Mix, fêmea",
+      "altura": "35cm de altura",
+      "largura": "46cm de largura",
+      "personalidade": "Carinhosa e tranquila",
+      "historia": "Mel tem 3 anos, adapta-se muito bem a apartamentos e já está com todas as vacinas e vermífugos em dia.",
+      "ongId": "lar-coracao-peludo",
+      "foto": "https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 11,
+      "nome": "Nina",
+      "especie": "Gatos",
+      "raca": "Tricolor, fêmea",
+      "altura": "27cm de altura",
+      "largura": "39cm de largura",
+      "personalidade": "Meiga e independente",
+      "historia": "Nina foi acolhida na região da Consolação, é castrada e adora receber carinho no queixo depois das refeições.",
+      "ongId": "lar-coracao-peludo",
+      "foto": "https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 12,
+      "nome": "Zeca",
+      "especie": "Silvestres",
+      "raca": "Periquito Australiano, macho",
+      "altura": "18cm de altura",
+      "largura": "14cm de largura",
+      "personalidade": "Ativo e sociável",
+      "historia": "Zeca chegou ao refúgio após entrega voluntária e convive pacificamente com outras aves de pequeno porte.",
+      "ongId": "refugio-silvestre",
+      "foto": "https://images.unsplash.com/photo-1522926193341-e9ffd686c60f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 13,
+      "nome": "Paçoca",
+      "especie": "Cães",
+      "raca": "Jack Russell Mix, macho",
+      "altura": "38cm de altura",
+      "largura": "50cm de largura",
+      "personalidade": "Esperto e brincalhão",
+      "historia": "Com apenas 1 ano, Paçoca aprende comandos com facilidade e adora caminhadas matinais.",
+      "ongId": "patas-de-afeto",
+      "foto": "https://images.unsplash.com/photo-1561037404-61cd46aa615b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 14,
+      "nome": "Cacau",
+      "especie": "Gatos",
+      "raca": "SRD Escama de Tartaruga, fêmea",
+      "altura": "29cm de altura",
+      "largura": "42cm de largura",
+      "personalidade": "Dócil e ronronadeira",
+      "historia": "Cacau foi resgatada de um telhado na Zona Leste, está castrada e procura um lar tranquilo com janelas teladas.",
+      "ongId": "amigos-bichos-zl",
+      "foto": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 15,
+      "nome": "Brutus",
+      "especie": "Grande Porte",
+      "raca": "Rottweiler Mix, macho",
+      "altura": "70cm de altura",
+      "largura": "90cm de largura",
+      "personalidade": "Calmo e protetor",
+      "historia": "Apesar do tamanho imponente, Brutus é um gigante gentil que adora crianças e já passou por adestramento básico.",
+      "ongId": "santuario-patas-grandes",
+      "foto": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 16,
+      "nome": "Bolinha",
+      "especie": "Silvestres",
+      "raca": "Coelho Mini Lion, macho",
+      "altura": "24cm de altura",
+      "largura": "32cm de largura",
+      "personalidade": "Curioso e manso",
+      "historia": "Bolinha é habituado ao contato humano, usa bandeja higiênica e precisa de espaço seguro para explorar.",
+      "ongId": "refugio-silvestre",
+      "foto": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 17,
+      "nome": "Toby",
+      "especie": "Cães",
+      "raca": "Bulldog Francês Mix, macho",
+      "altura": "36cm de altura",
+      "largura": "48cm de largura",
+      "personalidade": "Companheiro e tranquilo",
+      "historia": "Toby tem 4 anos, é muito apegado aos tutores e ideal para quem busca um companheiro calmo dentro de casa.",
+      "ongId": "lar-coracao-peludo",
+      "foto": "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 18,
+      "nome": "Maya",
+      "especie": "Grande Porte",
+      "raca": "Golden Retriever, fêmea",
+      "altura": "64cm de altura",
+      "largura": "82cm de largura",
+      "personalidade": "Afetuosa e sociável",
+      "historia": "Maya foi resgatada na Zona Sul, é castrada, vacinada e convive perfeitamente com outros cães e gatos.",
+      "ongId": "patas-de-afeto",
+      "foto": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 19,
+      "nome": "Simba",
+      "especie": "Gatos",
+      "raca": "SRD Laranja, macho",
+      "altura": "31cm de altura",
+      "largura": "46cm de largura",
+      "personalidade": "Brincalhão e carinhoso",
+      "historia": "Simba tem 1 ano, é cheio de energia e adora brinquedos interativos e sonecas no sofá.",
+      "ongId": "lar-coracao-peludo",
+      "foto": "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 20,
+      "nome": "Fred",
+      "especie": "Cães",
+      "raca": "Beagle, macho",
+      "altura": "41cm de altura",
+      "largura": "54cm de largura",
+      "personalidade": "Alegre e amigável",
+      "historia": "Fred foi acolhido na Zona Leste, está castrado e microchipado, pronto para levar alegria para sua nova família.",
+      "ongId": "amigos-bichos-zl",
+      "foto": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80"
     }
   ]
 }
